@@ -102,6 +102,7 @@ After following the tutorial, I reviewed the report and made these changes mysel
 
 ```
 powerbi-ecommerce-analysis/
+├── ecommerce_sales_dashboard.pdf 
 ├── ecommerce_sales_dashboard.pbix   # Power BI report
 ├── data/
 │   └── sales_data.csv               # Dataset

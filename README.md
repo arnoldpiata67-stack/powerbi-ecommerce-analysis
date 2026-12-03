@@ -84,7 +84,7 @@ Products ── Sales (fact) ── Regions
 
 After following the tutorial, I reviewed the report and made these changes myself:
 
-- **Added a `Net Sales` measure**: the original revenue KPI included cancelled orders, which overstated revenue by 23%.
+- **Added a `Net Sales` measure**: the original revenue KPI included €550K of cancelled orders (23% of total sales).
 - **Fixed chart titles** that did not match the data shown, and replaced a chart that repeated page 1 with a **cancelled sales by category** view.
 - **Translated the whole report into English**: tables, columns, measures, titles and axes.
 - Improved readability: axis titles, legend and colours.
